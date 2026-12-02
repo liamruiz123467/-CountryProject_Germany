@@ -27,9 +27,8 @@ nav a{
   color: rgb(204, 22, 22);
 }
 
-#main, #pic{
-   flex: 4;
-   font-size: 35px;
+#main{
+   font-size: 30px;
    color: rgb(255, 44, 44);
    justify-content: center;
 flex: 4;}
