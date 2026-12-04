@@ -52,6 +52,6 @@ flex: 4;}
 }
 
 #card img:hover{
-    filter:grayscale();
+    filter:brightness(1.5);
     transition:1s;
 }

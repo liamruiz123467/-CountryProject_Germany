@@ -1,0 +1,57 @@
+.container{
+    display: flex;
+    flex: 1;
+}
+
+body{
+  background-color: rgb(255, 214, 137);
+}
+
+nav{
+  padding:5px
+}
+nav a{
+  font-size: 25px;
+  color:rgb(233, 69, 19);
+  margin:0 20px 0 20px;
+  display:inline-block;
+  width:20%;
+  text-align:center;
+  background-color:rgb(255, 191, 71)
+}
+
+#banner{
+  justify-content: center;
+  background-color:rgb(255, 191, 71);
+  color:rgb(0, 0, 0);
+}
+
+#main{
+   font-size: 25px;
+   color: rgb(0, 0, 0);
+   justify-content: center;
+flex: 4;}
+
+#card img{
+  flex: 1;
+  margin: 50px;
+  padding: 5px;
+  box-shadow: 5px 5px rgb(185, 39, 39);
+  border-radius: 35px;
+}
+
+#footer{
+   display:flex;
+   flex: 1;
+   justify-content:center;
+   align-items: baseline;
+   background-color: rgb(255, 218, 55);
+   color: rgb(255, 136, 0);
+   font-size:larger;
+   
+}
+
+#card img:hover{
+    filter:drop-shadow(1);
+    transition:1s;
+}
