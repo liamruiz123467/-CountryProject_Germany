@@ -19,18 +19,20 @@ nav a{
   text-align:center;
   background-color:rgb(255, 191, 71);
   text-decoration: none;
+  text-shadow: 1px 1px black;
 }
 
 #banner{
   justify-content: center;
-  background-color:rgb(255, 191, 71);
+  background-color:rgb(238, 171, 47);
   color:rgb(0, 0, 0);
+  text-shadow: 1px 1px rgb(144, 33, 247);
 }
 
 #main{
    font-size: 25px;
-   color: rgb(255, 191, 71);
-   text-shadow: 2px 2px black;
+   color: rgb(255, 255, 255);
+   text-shadow: 3px 2px black;
    justify-content: center;
 flex: 4;}
 
@@ -38,7 +40,7 @@ flex: 4;}
   flex: 1;
   margin: 50px;
   padding: 5px;
-  box-shadow: 5px 5px rgb(185, 39, 39);
+  box-shadow: 5px 5px #5d82fa;
   border-radius: 35px;
 }
 

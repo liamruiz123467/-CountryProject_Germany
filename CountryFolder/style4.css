@@ -19,11 +19,12 @@ nav a{
   text-align:center;
   background-color:rgb(241, 35, 35);
   text-decoration: none;
+  text-shadow: 2px 2px black;
 }
 
 #banner{
   justify-content: center;
-  background-color:rgb(255, 191, 71);
+  background-color:rgb(245, 159, 0);
   color:rgb(255, 10, 10);
   text-shadow: 2px 2px rgb(168, 124, 43);
 }
@@ -39,7 +40,7 @@ flex: 4;}
   flex: 1;
   margin: 50px;
   padding: 5px;
-  box-shadow: 5px 5px rgb(185, 39, 39);
+  box-shadow: 5px 5px rgb(110, 107, 255);
   border-radius: 35px;
 }
 
